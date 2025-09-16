@@ -1,0 +1,1 @@
+insert into Employee (id,name,salary) values (1,'harsh',20000)
